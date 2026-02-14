@@ -1,0 +1,19 @@
+{
+  "name": "api-rest-basic",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/j0nyzf/api-rest-basic.git"
+  },
+  "bugs": {
+    "url": "https://github.com/j0nyzf/api-rest-basic/issues"
+  },
+  "homepage": "https://github.com/j0nyzf/api-rest-basic#readme",
+  "description": ""
+}
